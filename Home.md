@@ -1,7 +1,4 @@
-<!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.0//EN" "http://www.wapforum.org/DTD/xhtml-mobile10.dtd">
-<!-- saved from url=(0064)file:///C:/Users/nicholasf2/Documents/eatatkh/finalhomepage.html -->
-<html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
+<html>
 <title>K &amp; H Pizza</title>
 <style type="text/css">
 <!--
